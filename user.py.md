@@ -1,21 +1,5 @@
-milestone 2 summaries:
-    the big change that has been done in this class is the removal of inheritance from dict methods.
-    this change came because of 2 main reasons:
+Class User inheritance UserScraper and all the scraping methods 
 
-        1. the main purpose of inheritance dict methods was to save time and to be able to send the information
-        in single instance without creating a new data structure.
-        in these mile stone we realized that we don't need all the information about the user at once. thus we
-        need to "slice and dice" user to different data sets. to do so we will have to keep a strict order in the code
-        of the class variables.
-        in our opinion this is very(!) risky and not worth the 1 ms that was saved in creating a new data set.
-        memory wise - the data set id deleted after use so it's also negligible
-
-        2. the second purpose of inheritance dict methods was to make sure that no one is changing the class variables.
-        in a case of adding class variables after X users that were scrapped, a "hole" will be created in the data base
-        and the X first users won't have the added info.
-        because we'll be the only two programmers with excess to code, the fact that the data base is not in big scale
-        and that we decided not to try and catch programmer error (just user error) - we decided not to
-        inheritance dict methods.
 
 
     because we've changed the __init__ method to be shorter - all scraping info that is longer than one line
