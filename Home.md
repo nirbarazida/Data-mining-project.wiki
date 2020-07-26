@@ -3,16 +3,24 @@ Welcome to the Data-mining-project wiki!
 This document contains general information over important modules in the file
 
 
-## Files
 
-- [command_args](https://github.com/nirbarazida/Data-mining-project/blob/master/command_args.py) - file which arrange the user input from the command line.
-- [logger](https://github.com/nirbarazida/Data-mining-project/blob/master/logger.py) - file contains class logger - for general logger format.
-- [ORM](https://github.com/nirbarazida/Data-mining-project/blob/master/ORM.py) - file that defines schema using ORM - create tables and all relationships between the tables in the database.
-- [working_with_database](https://github.com/nirbarazida/Data-mining-project/blob/master/working_with_database.py) - file that contains most of the function which CRUD with the database.
-- [website](https://github.com/nirbarazida/Data-mining-project/blob/master/website.py) - includes the class Website(object) - create soup of pages, find last page and create soups for main topic pages.
-- [user_analysis](https://github.com/nirbarazida/Data-mining-project/blob/master/user_analysis.py) - includes the class UserAnalysis(Website) - create a generator of links for each individual user page.
-- [user](https://github.com/nirbarazida/Data-mining-project/blob/master/user.py) - includes the class User(Website) - extracts the data in the individual user file and add the data to the
-relevant tables.
+## Files
+- #### **src**:
+    - [__init__.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/__init__.py) - when importing src file to main will initialize general process such set connection, create engine etc.
+    - [conf.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/conf.py) - configuration file, generate all important values from json file and from the command line input
+    - [general.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/general.py) - general function that are being needed in multiple python file.
+    - [geo_location.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/geo_location.py) - file contains three nested function that receives a general location string and retrieves a generic country and continent   
+    - [logger.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/logger.py) - file contains class logger - for general logger format.
+    - [ORM.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/ORM.py) - file that defines schema using ORM - create tables and all relationships between the tables in the database.
+    - [user.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/user.py) - includes the class User(UserScraper) - extracts the data for the individual user and add it to the relevant tables in the data-base.
+    - [user_analysis.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/user_analysis.py) - includes the class UserAnalysis(Website) - create a generator of links for each individual user page.
+    - [user_scraper.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/user_scraper.py) - includes the class UserScraper(Object) - Receives the users url and scrapes all the information into class variables
+    - [website.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/website.py) - includes the class Website(object) - create soup of pages, find last page and create soups for main topic pages.
+    - [working_with_database.py](https://github.com/nirbarazida/Data-mining-project/blob/master/src/working_with_database.py) - file that contains most of the function which CRUD with the database.
+    
+- [create_json_file.py](https://github.com/nirbarazida/Data-mining-project/blob/master/create_json_file.py) - python file that generate the mining_constants.json
 - [mining_constants.json](https://github.com/nirbarazida/Data-mining-project/blob/master/mining_constants.json) - json format file contains the constants for all the program.
-                               each file imports the data that is relevant to run the file.
+                               the conf.py parse the json into class variables. The program will only use conf.py to import different variables. 
 - [requirements.txt](https://github.com/nirbarazida/Data-mining-project/blob/master/requirements.txt) - file with all the packages and dependencies of the project.
+
+
