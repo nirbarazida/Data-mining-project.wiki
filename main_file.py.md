@@ -1,4 +1,4 @@
-milestone 1 + 2 +3 : program implementations:
+Milestone 3: program implementations:
 1. create DB or use an existing one according to command line specifications.
 2. In the DB, create and use tables using ORM (SQLAlchemy)
 3. Get information about every web site using  API and commit it to the database.
