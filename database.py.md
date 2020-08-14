@@ -7,8 +7,8 @@ The class uses the ORM concept with the **SQL-alchemy** API: <br/>
 ORM lets us define tables and relationships using Python classes.
 also provides a system to query and manipulate the database using object-oriented code instead of writing SQL.
 
-the most important function is `insert_user_to_DB(self, user)`:
 
+the most important function is `insert_user_to_DB(self, user)`:
 
 to make as less commits as possible we've created a commit_list that collects all the new instance throughout
 the function and then adds and commits them at once.
